@@ -45,4 +45,4 @@ private:
 	GLuint compileShader(GLenum type, const std::string& source);
 	GLuint createProgramFromSources(const std::string& vertexSrc, const std::string& fragmentSrc);
 	std::string loadFile(const std::string& path);
-};````
+};```

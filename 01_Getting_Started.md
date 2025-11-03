@@ -17,7 +17,7 @@ Created a window, configured vertex data, and rendered the first triangle using 
 # Snippet
 ## Shader.h abstraction
 Encapsulates shader compilation, linking, and uniform handling. Keeps the main loop clean.
-```
+```cpp
 #pragma once
 
 #include <glad/glad.h>
@@ -52,7 +52,7 @@ private:
 ```
 
 ## VAO + VBO setup - two triangles
-```
+```cpp
 float vertices[] = {
 	// first triangle  // colors
 	 0.5f,  0.5f, 0.0f, 1.0f, 0.0f, 0.0f,  // top right
@@ -99,7 +99,7 @@ glBindVertexArray(0);
 ```
 
 ## Render loop
-```
+```cpp
 shaderProgram.use();
 
 // triangle one

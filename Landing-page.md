@@ -9,9 +9,9 @@ Progress notes from working through the LearnOpenGL book and building a renderin
 [github.com/Salach-Malejkum/LearnOpenGL](https://github.com/Salach-Malejkum/LearnOpenGL)
 
 # Sections
-[[01_Getting_Started]]
-[[02_Shaders]]
-[[03_Textures]]
-[[04_Transformations]]
-[[Notes]]
-[[Resources]]
+* [[01_Getting_Started]]
+* [[02_Shaders]]
+* [[03_Textures]]
+* [[04_Transformations]]
+* [[Notes]]
+* [[Resources]]

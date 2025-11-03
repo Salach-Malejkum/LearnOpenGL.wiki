@@ -1,16 +1,16 @@
 # Overview
 Introduction to shaders: creating, compiling, and using vertex and fragment shaders to control how your geometry is rendered.
-Covers basic concepts like inputs (in), outputs (out), and uniforms.
+Covers basic concepts like inputs (`in`), outputs (`out`), and uniforms.
 
 # Key points
 * Shader compilation
-* Swizzling (e.g., .xyz, .rgba) is very useful
-* Shader inputs (in) and outputs (out)
+* Swizzling (e.g., `.xyz`, `.rgba`) is very useful
+* Shader inputs (`in`) and outputs (`out`)
 * Using uniforms to pass data from CPU to GPU
 * Passing additional data to vertex shaders
 
 # Notes
-* I prefer using the file name to indicate the shader type (e.g., vertex.glsl) rather than relying on the extension
+* I prefer using the file name to indicate the shader type (e.g., `vertex.glsl`) rather than relying on the extension
 * Many transformations are simpler in shader code compared to raw OpenGL calls
 * Uniforms provide a clean way to send dynamic data (colors, matrices, flags) from the program to the shader
 

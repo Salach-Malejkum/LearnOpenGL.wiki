@@ -16,7 +16,7 @@ Created a window, configured vertex data, and rendered the first triangle using 
 
 # Snippet
 ```
-#pragma once
+\#pragma once
 
 #include <glad/glad.h>
 

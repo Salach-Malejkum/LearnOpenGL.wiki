@@ -1,5 +1,5 @@
 # Learn OpenGL Devlog
-Notes and progress from studying LearnOpenGL and building a small rendering engine for my portfolio.
+Notes and progress from studying [LearnOpenGL](https://learnopengl.com/book/book_pdf.pdf) and building a small rendering engine for my portfolio.
 Each section documents what I’ve learned, issues I ran into, and how I solved them.
 
 # Current Focus

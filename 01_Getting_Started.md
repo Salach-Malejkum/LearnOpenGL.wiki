@@ -15,7 +15,7 @@ Created a window, configured vertex data, and rendered the first triangle using 
 * The number of reusable components involved in drawing a single triangle is surprisingly high
 
 # Snippet
-## Shader.h abstraction
+### Shader.h abstraction
 Encapsulates shader compilation, linking, and uniform handling. Keeps the main loop clean.
 ```cpp
 #pragma once
@@ -42,7 +42,7 @@ public:
 };
 ```
 
-## VAO + VBO setup - two triangles
+### VAO + VBO setup - two triangles
 ```cpp
 float vertices[] = {
 	-0.5f, -0.5f, 0.0f,
@@ -67,7 +67,7 @@ glBindBuffer(GL_ARRAY_BUFFER, 0);
 glBindVertexArray(0);
 ```
 
-## Render loop
+### Render loop
 ```cpp
 shaderProgram.use();
 

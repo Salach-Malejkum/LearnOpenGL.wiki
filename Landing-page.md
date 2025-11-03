@@ -3,8 +3,8 @@ Notes and progress from studying LearnOpenGL and building a small rendering engi
 Each section documents what I’ve learned, issues I ran into, and how I solved them.
 
 # Current Focus
-Working with textures
-Refactoring for cleaner, reusable code
+* Working with textures
+* Refactoring for cleaner, reusable code
 
 # Repository
 github.com/Salach-Malejkum/LearnOpenGL

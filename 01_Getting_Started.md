@@ -15,7 +15,7 @@ Created a window, configured vertex data, and rendered the first triangle using 
 * The number of reusable components involved in drawing a single triangle is surprisingly high
 
 # Snippet
-`#pragma once
+```#pragma once
 
 #include <glad/glad.h>
 
@@ -45,4 +45,4 @@ private:
 	GLuint compileShader(GLenum type, const std::string& source);
 	GLuint createProgramFromSources(const std::string& vertexSrc, const std::string& fragmentSrc);
 	std::string loadFile(const std::string& path);
-};`
+};````

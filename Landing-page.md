@@ -1,17 +1,18 @@
 # Learn OpenGL Devlog
-Progress notes from working through the LearnOpenGL book and building a rendering portfolio.
+Notes and progress from studying LearnOpenGL and building a small rendering engine for my portfolio.
+Each section documents what I’ve learned, issues I ran into, and how I solved them.
 
 # Current Focus
-- Textures
-- Making the codebase reusable and DRY
+Working with textures
+Refactoring for cleaner, reusable code
 
-# Repo
-[github.com/Salach-Malejkum/LearnOpenGL](https://github.com/Salach-Malejkum/LearnOpenGL)
+# Repository
+github.com/Salach-Malejkum/LearnOpenGL
 
 # Sections
-* [[01_Getting_Started]]
-* [[02_Shaders]]
-* [[03_Textures]]
-* [[04_Transformations]]
-* [[Notes]]
-* [[Resources]]
+* [[01_Getting_Started]] — setup, window creation, first triangle
+* [[02_Shaders]] — vertex and fragment stages
+* [[03_Textures]] — loading and sampling
+* [[04_Transformations]] — model, view, and projection matrices
+* [[Notes]] — general findings, small experiments
+* [[Resources]] — references and links

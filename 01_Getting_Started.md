@@ -75,5 +75,7 @@ glBindVertexArray(VAO);
 glDrawArrays(GL_TRIANGLES, 0, 3);
 ```
 
-# Result screenshot
+# Optional exercise - Two triangles
+Demonstrates how the VAO/WBO setup can scale to multiple objects.
+
 <img width="800" height="632" alt="obraz" src="https://github.com/user-attachments/assets/3c50fac9-8cc0-4762-854d-28e31613a48e" />

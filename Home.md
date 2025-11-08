@@ -7,7 +7,7 @@ Each section documents what I’ve learned, issues I ran into, and how I solved 
 * Refactoring for cleaner, reusable code
 
 # Repository
-github.com/Salach-Malejkum/LearnOpenGL
+https://github.com/Salach-Malejkum/LearnOpenGL
 
 # Sections
 * [[01_Getting_Started]] — setup, window creation, first triangle
